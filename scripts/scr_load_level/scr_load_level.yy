@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_load_level",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_load_level",
+  "parent":{
+    "name":"main2",
+    "path":"main2.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

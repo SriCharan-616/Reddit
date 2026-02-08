@@ -1,0 +1,15 @@
+{
+  "$GMRedditOptions":"v2",
+  "%Name":"Reddit",
+  "name":"Reddit",
+  "option_reddit_devvit_project_id":"sobojap",
+  "option_reddit_devvit_project_path":"E:\\Sokoban\\sobojap",
+  "option_reddit_display_cursor":true,
+  "option_reddit_game_name":"sokoban",
+  "option_reddit_interpolate_pixels":false,
+  "option_reddit_scale":0,
+  "option_reddit_texture_page":"512x512",
+  "option_reddit_transparent_background":false,
+  "resourceType":"GMRedditOptions",
+  "resourceVersion":"2.0",
+}
